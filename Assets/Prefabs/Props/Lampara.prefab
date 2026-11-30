@@ -47,13 +47,13 @@ Light:
   m_Intensity: 8
   m_Range: 7
   m_SpotAngle: 140
-  m_InnerSpotAngle: 30
+  m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 0.5, y: 0.5}
   m_Shadows:
     m_Type: 2
     m_Resolution: -1
     m_CustomResolution: -1
-    m_Strength: 0.5
+    m_Strength: 0.4
     m_Bias: 0.05
     m_NormalBias: 0.4
     m_NearPlane: 0.2
@@ -177,7 +177,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 9fbc05e67b883a24b8059d73a2590352, type: 3}
       propertyPath: m_Name
-      value: lamp (1)
+      value: Lampara
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
