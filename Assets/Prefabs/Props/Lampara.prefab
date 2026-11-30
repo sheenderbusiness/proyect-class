@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 3133277030056632652}
   - component: {fileID: 8969901578999031105}
   - component: {fileID: 5830180395638476222}
+  - component: {fileID: 4472684329606038049}
   m_Layer: 0
   m_Name: Spot Light
   m_TagString: Untagged
@@ -127,6 +128,18 @@ MonoBehaviour:
   m_ShadowLayerMask: 1
   m_RenderingLayers: 1
   m_ShadowRenderingLayers: 1
+--- !u!114 &4472684329606038049
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4187268848186637677}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1489180be2538e0478a83eaa515f70d0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BlinkScript
 --- !u!1001 &416882903434765535
 PrefabInstance:
   m_ObjectHideFlags: 0
